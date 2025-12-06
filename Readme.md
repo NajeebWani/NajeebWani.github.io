@@ -1,0 +1,1 @@
+### Data Scientist skilled in Python, data analysis, data visualization, SQL, and machine learning. I work across the data pipeline, from cleaning and modeling to presenting insights that actually make sense to humans
